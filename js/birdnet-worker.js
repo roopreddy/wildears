@@ -20,7 +20,7 @@ const TF_URL = 'https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.14.0/dist/tf.min
 const SAMPLE_RATE = 48000;
 const WINDOW_SECONDS = 3;
 const WINDOW_SAMPLES = SAMPLE_RATE * WINDOW_SECONDS; // 144,000
-const DEFAULT_THRESHOLD = 0.1;
+const DEFAULT_THRESHOLD = 0.15;
 
 let birdModel = null;
 let labelsList = [];
@@ -83,6 +83,51 @@ async function initialize() {
   }
 }
 
+// ── Audio Preprocessing ───────────────────────────────────────────────────────
+
+/**
+ * Clean raw microphone audio before inference.
+ * Removes low-frequency noise (wind, traffic, handling) that phone mics pick up
+ * and that can dominate the spectrogram, masking bird calls.
+ */
+function preprocessAudio(raw) {
+  const out = new Float32Array(raw.length);
+
+  // 1. DC offset removal (mic bias / handling noise)
+  let sum = 0;
+  for (let i = 0; i < raw.length; i++) sum += raw[i];
+  const dc = sum / raw.length;
+  for (let i = 0; i < raw.length; i++) out[i] = raw[i] - dc;
+
+  // 2. High-pass filter ~150 Hz to suppress wind, traffic rumble, and hum.
+  //    1-pole IIR: y[n] = α·(y[n-1] + x[n] – x[n-1]), α ≈ 0.98 at 48 kHz.
+  //    Bird calls are mostly above 1 kHz, so this is very conservative.
+  const alpha = 0.98;
+  let prevX = out[0], prevY = out[0];
+  for (let i = 1; i < out.length; i++) {
+    prevY = alpha * (prevY + out[i] - prevX);
+    prevX = out[i];
+    out[i] = prevY;
+  }
+
+  // 3. Clamp to [-1, 1]
+  for (let i = 0; i < out.length; i++) {
+    out[i] = Math.max(-1, Math.min(1, out[i]));
+  }
+
+  return out;
+}
+
+/**
+ * Compute RMS energy of audio buffer — used to detect silence / noise-only
+ * recordings before wasting time on inference.
+ */
+function getAudioRMS(samples) {
+  let sumSq = 0;
+  for (let i = 0; i < samples.length; i++) sumSq += samples[i] * samples[i];
+  return Math.sqrt(sumSq / samples.length);
+}
+
 // ── Run inference ─────────────────────────────────────────────────────────────
 
 async function predict(audioData, threshold) {
@@ -105,9 +150,18 @@ async function predict(audioData, threshold) {
       samples.set(audioData);
     }
 
-    // Clamp to [-1, 1]
-    for (let i = 0; i < samples.length; i++) {
-      samples[i] = Math.max(-1, Math.min(1, samples[i]));
+    // Clean audio: remove DC offset + high-pass filter low-frequency noise
+    samples = preprocessAudio(samples);
+
+    // Energy gate — skip inference on silence / very quiet recordings
+    const rms = getAudioRMS(samples);
+    if (rms < 0.01) {
+      postMessage({
+        type: 'results',
+        detections: [],
+        warning: 'Recording is very quiet — try holding your device closer to the sound source.'
+      });
+      return;
     }
 
     // Run inference
@@ -138,7 +192,13 @@ async function predict(audioData, threshold) {
     detections.sort((a, b) => b.confidence - a.confidence);
     const topDetections = detections.slice(0, 10);
 
-    postMessage({ type: 'results', detections: topDetections });
+    // Warn if top result has low confidence (likely noise, not a clear call)
+    let warning = '';
+    if (topDetections.length > 0 && topDetections[0].confidence < 0.3) {
+      warning = 'Low confidence — results may be unreliable. Try a clearer recording with less background noise.';
+    }
+
+    postMessage({ type: 'results', detections: topDetections, warning });
 
   } catch (err) {
     postMessage({ type: 'predict_error', error: err.message || String(err) });

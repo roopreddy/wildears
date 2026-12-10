@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WildEars — FLL BIOGLOW Judge FAQ Prep</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f5f5;
+      color: #1a1a1a;
+      line-height: 1.6;
+      padding: 0.5in;
+    }
+
+    :root {
+      --green-dark: #1a472a;
+      --green-mid: #2d6a4f;
+      --green-light: #52b788;
+      --green-pale: #d8f3dc;
+      --red: #dc3545;
+      --blue: #0d6efd;
+      --orange: #fd7e14;
+      --purple: #6f42c1;
+    }
+
+    .doc {
+      max-width: 8.5in;
+      margin: 0 auto;
+      background: white;
+      padding: 0.6in;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+
+    .header {
+      text-align: center;
+      border-bottom: 3px solid var(--green-dark);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    .header h1 {
+      font-size: 1.6rem;
+      color: var(--green-dark);
+      margin-bottom: 4px;
+    }
+    .header .subtitle {
+      font-size: 0.95rem;
+      color: var(--green-mid);
+      font-weight: 600;
+    }
+    .header .badge {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 14px;
+      background: var(--green-pale);
+      color: var(--green-dark);
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .section {
+      margin-bottom: 28px;
+      page-break-inside: avoid;
+    }
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+    .section-title.green { background: var(--green-dark); }
+    .section-title.blue { background: var(--blue); }
+    .section-title.orange { background: var(--orange); }
+    .section-title.purple { background: var(--purple); }
+    .section-title.red { background: var(--red); }
+
+    .faq-item {
+      margin-bottom: 16px;
+      padding: 12px 16px;
+      background: #fafafa;
+      border-left: 4px solid var(--green-light);
+      border-radius: 0 6px 6px 0;
+    }
+    .faq-item.highlight {
+      background: #fffde7;
+      border-left-color: var(--orange);
+    }
+    .faq-item.critical {
+      background: #fff5f5;
+      border-left-color: var(--red);
+    }
+
+    .question {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--green-dark);
+      margin-bottom: 6px;
+    }
+    .question::before {
+      content: 'Q: ';
+      color: var(--green-mid);
+      font-weight: 800;
+    }
+
+    .answer {
+      font-size: 0.85rem;
+      color: #333;
+      line-height: 1.65;
+    }
+    .answer strong { color: var(--green-dark); }
+    .answer ul {
+      margin: 6px 0 6px 20px;
+    }
+    .answer li {
+      margin-bottom: 3px;
+    }
+
+    .tip {
+      margin-top: 8px;
+      padding: 6px 10px;
+      background: var(--green-pale);
+      border-radius: 4px;
+      font-size: 0.78rem;
+      color: var(--green-dark);
+      font-style: italic;
+    }
+    .tip::before {
+      content: 'TIP: ';
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px dashed #ccc;
+      margin: 20px 0;
+    }
+
+    @media print {
+      body { background: white; padding: 0; }
+      .doc { box-shadow: none; padding: 0.4in; }
+      .faq-item { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="doc">
+
+    <div class="header">
+      <h1>WildEars — Judge & Referee FAQ Prep Sheet</h1>
+      <div class="subtitle">Prepared Answers for Innovation Project & Robot Design Judging</div>
+      <div class="badge">FIRST LEGO League &middot; BIOGLOW 2026&ndash;27</div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 1: INNOVATION PROJECT — THE PROBLEM
+         ═══════════════════════════════════════════════════════════ -->
+    <div class="section">
+      <div class="section-title green">1. Innovation Project — The Problem</div>
+
+      <div class="faq-item highlight">
+        <div class="question">What problem are you trying to solve?</div>
+        <div class="answer">
+          North America has lost <strong>3 billion birds since 1970</strong>, and frog and mammal populations are also declining. To protect wildlife, scientists need to know what species are where — but traditional biodiversity surveys require <strong>expensive equipment and trained experts</strong>. Most people hear wildlife every day but have no way to identify what they're hearing or contribute that data. WildEars solves this by turning <strong>any phone into a free, AI-powered wildlife sound identifier</strong> that anyone can use.
+        </div>
+        <div class="tip">This is your opening — practice delivering it in under 30 seconds.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How does your project connect to the BIOGLOW theme?</div>
+        <div class="answer">
+          BIOGLOW is about understanding and protecting living systems. WildEars directly supports <strong>biodiversity monitoring</strong> — one of the biggest challenges in conservation biology. By letting anyone identify wildlife sounds and log sightings, we create a <strong>community science network</strong> that helps track species populations, detect invasive species early, and raise awareness about local wildlife — all key goals of the BIOGLOW challenge.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">Why is this problem important to your community specifically?</div>
+        <div class="answer">
+          Sacramento has an incredible mix of native wildlife — <strong>California Quail, Yellow-billed Magpie (found ONLY in California), Barn Owls, River Otters</strong> — but also faces pressure from invasive species like <strong>European Starlings</strong> (200 million in North America, causing $800M in crop damage yearly) and <strong>American Bullfrogs</strong> that threaten native frogs. The American River Parkway, Effie Yeaw Nature Center, and local parks are all places where WildEars can make a real impact.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">Who did you talk to as experts? What did they say?</div>
+        <div class="answer">
+          We consulted with:
+          <ul>
+            <li>A <strong>naturalist at the Effie Yeaw Nature Center</strong>, who said: <em>"Tools like this help people connect with nature right in their own backyard. When you can name what you hear, you start paying attention."</em></li>
+            <li>A <strong>volunteer with the Sacramento Audubon Society</strong>, who said: <em>"Community science data is vital. The more eyes — and ears — we have in the field, the better we can track population changes."</em></li>
+          </ul>
+          Their feedback confirmed that <strong>accessibility and ease of use</strong> are the most important things — which is why WildEars requires zero downloads, zero sign-ups, and works in any browser.
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 2: INNOVATION PROJECT — THE SOLUTION
+         ═══════════════════════════════════════════════════════════ -->
+    <div class="section">
+      <div class="section-title green">2. Innovation Project — The Solution</div>
+
+      <div class="faq-item highlight">
+        <div class="question">How does WildEars work? Can you walk me through it?</div>
+        <div class="answer">
+          <strong>4 simple steps:</strong>
+          <ul>
+            <li><strong>Step 1:</strong> Open the website on any phone, tablet, or computer — no app install needed.</li>
+            <li><strong>Step 2:</strong> Record 3 seconds of a wildlife sound, or upload an audio file.</li>
+            <li><strong>Step 3:</strong> The AI identifies the species instantly — you get the name, confidence score, photos, and fun facts.</li>
+            <li><strong>Step 4:</strong> Save the sighting to your log, view it on a map, or export your data as a CSV to share with scientists.</li>
+          </ul>
+          Everything runs <strong>100% in the browser</strong> — your audio never leaves your device.
+        </div>
+        <div class="tip">If possible, offer a live demo during judging! Record a bird sound clip on your phone ahead of time as a backup.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What makes WildEars different from other apps like Merlin or iNaturalist?</div>
+        <div class="answer">
+          <ul>
+            <li><strong>No download required</strong> — works instantly in any web browser (Merlin requires an app download + species packs)</li>
+            <li><strong>100% private</strong> — audio never leaves the device (most apps upload audio to cloud servers)</li>
+            <li><strong>Birds AND mammals</strong> — we built a custom Sacramento mammal classifier on top of bird identification</li>
+            <li><strong>Invasive species alerts</strong> — automatically flags invasive species and explains their impact</li>
+            <li><strong>Zero cost, zero accounts</strong> — no sign-up, no subscription, no paywalls</li>
+            <li><strong>Works offline</strong> — after the first visit, the AI models are cached and work without internet</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How many species can it identify?</div>
+        <div class="answer">
+          <strong>Over 6,500 bird species</strong> worldwide using BirdNET (from the Cornell Lab of Ornithology), plus frogs, coyotes, and other vocalizing wildlife. We also built a <strong>custom classifier for 16 Sacramento-area mammals</strong> including coyotes, river otters, raccoons, bobcats, and invasive species like feral pigs and nutria.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How accurate is it?</div>
+        <div class="answer">
+          <strong>BirdNET</strong> (the bird model from Cornell) is one of the best bird sound classifiers in the world, used by professional researchers. Our <strong>custom mammal classifier reached 80% validation accuracy</strong> — trained from scratch by our team using real wildlife audio data from iNaturalist. We use <strong>confidence thresholds</strong> (only showing results above 10% for birds, 40% for mammals) to avoid false identifications.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What happens when an invasive species is detected?</div>
+        <div class="answer">
+          WildEars <strong>automatically flags invasive species</strong> with a prominent red "INVASIVE" badge and a warning banner. The result card explains why that species is harmful. Users can save the sighting with GPS coordinates and share the data with local wildlife managers. This helps communities <strong>track invasive species spread</strong> and respond faster.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How could your solution be shared with others?</div>
+        <div class="answer">
+          WildEars is <strong>already live and free</strong> at <strong>roopreddy.github.io/wildears</strong> — anyone with a phone can use it right now. We created a <strong>trifold brochure</strong> with a QR code for outreach at nature centers, schools, and parks. Because it's a website (not an app), there's nothing to install — just scan and go. The CSV export feature means data can be shared directly with scientists, parks departments, and organizations like the Audubon Society.
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 3: INNOVATION PROJECT — TECHNICAL DEEP DIVE
+         ═══════════════════════════════════════════════════════════ -->
+    <div class="section">
+      <div class="section-title blue">3. Technical Deep Dive (Judges May Ask)</div>
+
+      <div class="faq-item">
+        <div class="question">What AI/machine learning models does WildEars use?</div>
+        <div class="answer">
+          WildEars uses <strong>three AI models</strong>:
+          <ul>
+            <li><strong>BirdNET</strong> — from Cornell Lab & Chemnitz University. Identifies 6,500+ bird species from 3-second audio clips. Runs via TensorFlow.js in the browser.</li>
+            <li><strong>YAMNet</strong> — Google's audio feature extractor. Converts raw audio into 1,024-dimensional "embedding" vectors that represent the sound's characteristics.</li>
+            <li><strong>Custom Mammal Classifier</strong> — our own neural network, built on top of YAMNet embeddings, trained to recognize 16 Sacramento-area mammal species.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">You trained your own AI model? How?</div>
+        <div class="answer">
+          Yes! We trained the mammal classifier ourselves:
+          <ul>
+            <li><strong>Data:</strong> Downloaded ~4,800 real wildlife audio clips from iNaturalist (research-grade observations)</li>
+            <li><strong>Augmentation:</strong> Applied pitch shifting, time stretching, noise injection, and gain variation to make the model more robust</li>
+            <li><strong>Architecture:</strong> Two dense layers (512 and 256 neurons) with batch normalization and dropout to prevent overfitting</li>
+            <li><strong>Training:</strong> 60 epochs with early stopping, balanced class weights, and learning rate scheduling</li>
+            <li><strong>Result:</strong> 80% validation accuracy (up from ~40% without our fine-tuning)</li>
+            <li><strong>Deployment:</strong> Converted to TensorFlow.js format (~500KB) so it runs entirely in the browser</li>
+          </ul>
+        </div>
+        <div class="tip">Be prepared to explain "overfitting" (memorizing training data instead of learning patterns) and "dropout" (randomly turning off neurons during training to improve generalization).</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How does the audio processing work?</div>
+        <div class="answer">
+          <ul>
+            <li>The microphone records at <strong>48,000 samples per second</strong> (48kHz) using the Web Audio API</li>
+            <li>We use an <strong>AudioWorklet</strong> (a special browser thread) to buffer audio in real-time without blocking the interface</li>
+            <li>For mammals, we apply <strong>DC offset removal</strong> (removes electrical bias) and a <strong>pre-emphasis filter</strong> (boosts animal call frequencies, suppresses wind noise)</li>
+            <li>For uploaded files, we find the <strong>most energetic 3-second window</strong> automatically</li>
+            <li>AI inference runs in a <strong>Web Worker</strong> (background thread) so the app stays responsive</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">Why did you build a website instead of a mobile app?</div>
+        <div class="answer">
+          <ul>
+            <li><strong>Zero friction:</strong> No download, no app store, no storage space needed — just open a link</li>
+            <li><strong>Cross-platform:</strong> Works on iPhone, Android, tablets, laptops, Chromebooks — any device with a browser</li>
+            <li><strong>Privacy:</strong> Everything runs locally; no server needed means no data collection</li>
+            <li><strong>PWA technology:</strong> Users can still "install" it to their home screen and it works offline, so it feels like a native app</li>
+            <li><strong>Free hosting:</strong> GitHub Pages hosts the site for free — no server costs ever</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What programming languages and tools did you use?</div>
+        <div class="answer">
+          <ul>
+            <li><strong>JavaScript</strong> — the entire web app (no frameworks, vanilla JS)</li>
+            <li><strong>Python</strong> — for training the mammal classifier (TensorFlow, Keras, NumPy, librosa)</li>
+            <li><strong>TensorFlow.js</strong> — runs AI models in the browser</li>
+            <li><strong>Leaflet.js</strong> — interactive map for sightings</li>
+            <li><strong>HTML/CSS</strong> — responsive UI design</li>
+            <li><strong>Service Worker</strong> — offline caching (PWA)</li>
+            <li><strong>iNaturalist API</strong> — downloaded training data (research-grade wildlife audio)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What was the biggest technical challenge?</div>
+        <div class="answer">
+          Getting the <strong>mammal classifier to work accurately in the browser</strong>. Our first attempt only had ~40% accuracy. We improved to 80% by:
+          <ul>
+            <li>Using <strong>data augmentation</strong> (pitch shifting, noise injection) to simulate real-world conditions</li>
+            <li>Adding <strong>L2 regularization and dropout</strong> to prevent overfitting on our limited training data</li>
+            <li>Implementing <strong>audio pre-processing</strong> (DC removal + pre-emphasis filter) to clean up recordings before analysis</li>
+            <li>Stripping regularizer metadata from the model before converting to TensorFlow.js (which caused loading errors otherwise)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 4: INVASIVE SPECIES & BIOGLOW IMPACT
+         ═══════════════════════════════════════════════════════════ -->
+    <div class="section">
+      <div class="section-title red">4. Invasive Species & Environmental Impact</div>
+
+      <div class="faq-item critical">
+        <div class="question">Can you tell me about an invasive species your project addresses?</div>
+        <div class="answer">
+          <strong>European Starlings:</strong> In 1890, 100 starlings were released in New York's Central Park by a group that wanted every bird mentioned by Shakespeare in America. Today, there are over <strong>200 million</strong> across the continent. They aggressively <strong>outcompete native cavity-nesting birds</strong> like bluebirds, woodpeckers, and swallows for nest sites, spread disease, and cause <strong>$800 million in crop damage</strong> per year. WildEars detects them automatically and flags them so communities can track their spread.
+        </div>
+        <div class="tip">Judges love specific numbers and stories. The "Shakespeare" origin story is memorable — use it!</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What other invasive species does WildEars detect?</div>
+        <div class="answer">
+          Our mammal classifier includes <strong>7 invasive mammal species</strong> relevant to Sacramento:
+          <ul>
+            <li><strong>Feral Pig</strong> — destructive to foothill ecosystems</li>
+            <li><strong>Red Fox</strong> — non-native to California, competes with native gray fox</li>
+            <li><strong>Rat</strong> — disease vector in urban areas</li>
+            <li><strong>Feral Goat</strong> — causes severe vegetation damage</li>
+            <li><strong>Nutria</strong> — invasive rodent entering the Sacramento Delta, damages levees</li>
+            <li><strong>Feral Cat</strong> — kills billions of birds and small mammals annually</li>
+            <li><strong>Virginia Opossum</strong> — invasive to California, impacts native species</li>
+          </ul>
+          BirdNET also detects <strong>American Bullfrog</strong> (invasive, threatens native frogs) and European Starling.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How does WildEars help the environment in a practical way?</div>
+        <div class="answer">
+          <ul>
+            <li><strong>Early detection:</strong> Invasive species are easiest to manage when caught early. WildEars alerts users immediately when an invasive is detected.</li>
+            <li><strong>Community mapping:</strong> Sightings saved with GPS create a map showing where species are found — data that's useful for parks and wildlife agencies.</li>
+            <li><strong>CSV export:</strong> Sighting data can be shared directly with scientists and wildlife managers for population tracking.</li>
+            <li><strong>Awareness:</strong> Most people don't know what an invasive species is. WildEars educates users right at the moment they encounter one.</li>
+            <li><strong>Zero environmental cost:</strong> No servers, no batteries, no physical devices — just a website.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 5: ROBOT DESIGN & MISSIONS PROGRAMMING
+         ═══════════════════════════════════════════════════════════ -->
+    <div class="section">
+      <div class="section-title orange">5. Robot Design & Missions Programming</div>
+
+      <div class="faq-item highlight">
+        <div class="question">What programming software/language do you use for the robot?</div>
+        <div class="answer">
+          <em>[Fill in your team's answer — e.g., SPIKE Prime with Python, or Word Blocks, or EV3 with block-based programming.]</em>
+          <br><br>
+          <strong>Example answer:</strong> We use <strong>LEGO SPIKE Prime with Python</strong>. We chose Python because it gives us more precise control over motor speeds, sensor timing, and complex logic like loops and conditions. Our team learned Python specifically for this competition.
+        </div>
+        <div class="tip">Judges want to hear that the TEAM made the choice and that you understand WHY you chose it.</div>
+      </div>
+
+      <div class="faq-item highlight">
+        <div class="question">How did you decide which missions to attempt?</div>
+        <div class="answer">
+          <em>[Fill in your team's strategy — example below:]</em>
+          <br><br>
+          <strong>Example answer:</strong> We analyzed all the missions and <strong>ranked them by points-per-second</strong> — how many points each mission earns divided by how long it takes. We prioritized missions that are <strong>clustered together</strong> on the mat so the robot doesn't waste time traveling. We also considered <strong>reliability</strong> — a 20-point mission we can hit 9 out of 10 times is better than a 30-point mission we only hit half the time.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How do you make your robot runs consistent and reliable?</div>
+        <div class="answer">
+          <em>[Fill in your team's approach — example below:]</em>
+          <ul>
+            <li><strong>Gyro sensor:</strong> We use the gyro for precise turns instead of timed motor rotations, which can drift</li>
+            <li><strong>Consistent starting position:</strong> We built a jig/alignment guide in the launch area</li>
+            <li><strong>Speed control:</strong> We run at moderate speeds (not full power) for more accurate movements</li>
+            <li><strong>Testing:</strong> We run each mission program 10+ times and track our success rate in a spreadsheet</li>
+            <li><strong>Modular programs:</strong> Each mission has its own program so a failure in one doesn't affect others</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What sensors does your robot use and why?</div>
+        <div class="answer">
+          <em>[Fill in your team's answer — example below:]</em>
+          <ul>
+            <li><strong>Gyro sensor:</strong> For accurate turning (degrees instead of time-based turns)</li>
+            <li><strong>Color sensor:</strong> For line following and detecting specific colored markers on the mat</li>
+            <li><strong>Distance/ultrasonic sensor:</strong> For detecting walls or mission models at specific distances</li>
+            <li><strong>Force sensor:</strong> For detecting when the robot has made contact with a mission model</li>
+          </ul>
+        </div>
+        <div class="tip">Explain how each sensor improves RELIABILITY, not just what it does.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What attachments did you design? How do they work?</div>
+        <div class="answer">
+          <em>[Fill in your team's specific attachments — example framework:]</em>
+          <br><br>
+          For each attachment, be ready to explain:
+          <ul>
+            <li>Which mission(s) it's designed for</li>
+            <li>How the mechanism works (push, pull, lift, turn, grab)</li>
+            <li>Why you chose this design over alternatives you tried</li>
+            <li>How quickly it can be swapped during the match</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How did you test and debug your programs?</div>
+        <div class="answer">
+          <em>[Fill in your team's answer — example below:]</em>
+          <ul>
+            <li>We run each program <strong>at least 10 times</strong> and record success/failure in a log</li>
+            <li>When something fails, we <strong>identify the specific step</strong> that went wrong (was it a turn? distance? timing?)</li>
+            <li>We make <strong>one small change at a time</strong> and re-test — never change multiple things at once</li>
+            <li>We use <strong>print statements</strong> (or sensor readouts) to see what the robot "thinks" is happening</li>
+            <li>Before competition day, we do <strong>full run-throughs</strong> under time pressure to simulate real conditions</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What was your robot's biggest challenge and how did you solve it?</div>
+        <div class="answer">
+          <em>[Fill in your team's specific story — judges love hearing about iteration and problem-solving. Example framework:]</em>
+          <br><br>
+          <strong>Structure your answer as:</strong> "Our biggest challenge was [specific problem]. At first we tried [first approach], but it didn't work because [reason]. Then we tried [second approach] and discovered [insight]. Our final solution was [what you did], and now it works [success rate]% of the time."
+        </div>
+        <div class="tip">Judges care MORE about your problem-solving process than about having a perfect robot. Show that you learned from failure.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How did each team member contribute to robot design?</div>
+        <div class="answer">
+          <em>[Fill in — every team member should be able to explain their specific role. Example roles:]</em>
+          <ul>
+            <li><strong>Driver/operator:</strong> Practices launching and attachment swaps</li>
+            <li><strong>Programmer(s):</strong> Writes and debugs mission code</li>
+            <li><strong>Builder(s):</strong> Designs base robot and attachment mechanisms</li>
+            <li><strong>Strategist:</strong> Analyzes mission points, plans run order</li>
+            <li><strong>Tester:</strong> Runs reliability tests and tracks data</li>
+          </ul>
+          <strong>Key message:</strong> Everyone on the team understands how the robot works, even if they specialize in different areas.
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 6: CORE VALUES
+         ═══════════════════════════════════════════════════════════ -->
+    <div class="section">
+      <div class="section-title purple">6. Core Values Questions</div>
+
+      <div class="faq-item">
+        <div class="question">How does your team work together? How do you make decisions?</div>
+        <div class="answer">
+          <em>[Fill in your team's approach — example below:]</em>
+          <br><br>
+          We make decisions by <strong>discussing as a team and voting</strong> when we disagree. Everyone gets a chance to share their idea before we decide. For technical decisions (like which missions to run), we use <strong>data</strong> — we test both options and go with what the evidence shows works better.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How did you handle disagreements on the team?</div>
+        <div class="answer">
+          <em>[Fill in a specific example — judges want a REAL story, not a generic answer. Framework:]</em>
+          <br><br>
+          "One time, [Team Member A] wanted to [approach 1] and [Team Member B] wanted to [approach 2]. We decided to [how you resolved it — tried both, voted, compromised, etc.]. In the end, we learned that [lesson learned]."
+        </div>
+        <div class="tip">Be honest about disagreements — judges expect them. What matters is HOW you resolved them respectfully.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What did you learn from other teams or mentors?</div>
+        <div class="answer">
+          <em>[Fill in — example areas:]</em>
+          <ul>
+            <li>Techniques from YouTube videos or FLL community forums</li>
+            <li>Ideas from practice scrimmages with other teams</li>
+            <li>Advice from coaches/mentors about project presentation</li>
+            <li>Feedback from experts (naturalists, Audubon Society volunteers)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What does "gracious professionalism" mean to your team?</div>
+        <div class="answer">
+          <em>[Fill in your team's perspective — example:]</em>
+          <br><br>
+          It means competing hard but <strong>helping others succeed too</strong>. For example, if another team's robot breaks down, we'd offer to help fix it. We cheer for other teams during their runs. We share our ideas openly because the goal isn't just to win — it's to make everyone better at solving real-world problems.
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 7: TRICKY / CURVEBALL QUESTIONS
+         ═══════════════════════════════════════════════════════════ -->
+    <div class="section">
+      <div class="section-title red">7. Tricky & Curveball Questions</div>
+
+      <div class="faq-item critical">
+        <div class="question">What are the limitations of WildEars? What doesn't it do well?</div>
+        <div class="answer">
+          Being honest about limitations shows maturity:
+          <ul>
+            <li><strong>Noisy environments:</strong> Background noise (traffic, wind, talking) can reduce accuracy</li>
+            <li><strong>Mammal accuracy:</strong> 80% is good but not perfect — some species sound similar (e.g., different rodent squeaks)</li>
+            <li><strong>Requires initial internet:</strong> The AI models (~33MB total) must be downloaded once before offline use</li>
+            <li><strong>Short recordings:</strong> 3 seconds may not catch a complete call for some species</li>
+            <li><strong>Not all species:</strong> Insects, fish, reptiles, and silent mammals aren't covered</li>
+          </ul>
+          We see these as <strong>areas for improvement</strong>, not failures.
+        </div>
+        <div class="tip">Judges respect teams who know their limitations. Never pretend your solution is perfect.</div>
+      </div>
+
+      <div class="faq-item critical">
+        <div class="question">Did anyone help you with the coding? How much did adults help?</div>
+        <div class="answer">
+          <em>[Be honest! Judges can tell when students didn't do the work. Fill in accurately:]</em>
+          <br><br>
+          <strong>Honest framework:</strong> "We did [specific things] ourselves. [Mentor/parent] helped us with [specific things, like setting up the development environment or explaining a concept]. We learned [specific skills] by doing this project — for example, [team member] learned how to [specific skill] and can explain how it works."
+          <br><br>
+          <strong>Key:</strong> Every team member should be able to explain their contribution and the basic concepts behind it.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">If you could start over, what would you do differently?</div>
+        <div class="answer">
+          <em>[Fill in your team's honest reflection — example ideas:]</em>
+          <ul>
+            <li>Start collecting more training data earlier for better mammal accuracy</li>
+            <li>Test with real outdoor recordings sooner (not just clean lab recordings)</li>
+            <li>Plan the presentation timeline earlier so we're not rushing at the end</li>
+            <li>Spend more time on user testing with people who aren't on the team</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">What's next for WildEars? What would you add in the future?</div>
+        <div class="answer">
+          <ul>
+            <li><strong>More mammals:</strong> Expand beyond Sacramento to cover all California species</li>
+            <li><strong>Insect sounds:</strong> Add cricket, cicada, and bee identification</li>
+            <li><strong>Community features:</strong> Let users share sightings publicly to create a heat map of local biodiversity</li>
+            <li><strong>Seasonal alerts:</strong> Notify users when migratory birds arrive in their area</li>
+            <li><strong>School integration:</strong> Create lesson plans so teachers can use WildEars as a biology teaching tool</li>
+            <li><strong>Partnerships:</strong> Work with local parks to install QR code signs that link to WildEars</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="question">How do you know people would actually use this?</div>
+        <div class="answer">
+          <ul>
+            <li>The site is <strong>already live</strong> — people can use it right now</li>
+            <li>We've tested it at <em>[fill in: nature walks, school events, family outings, etc.]</em></li>
+            <li>The experts we consulted confirmed there's <strong>real demand</strong> for accessible biodiversity tools</li>
+            <li>Apps like Merlin (which requires downloads) have millions of users — a zero-install version removes the biggest barrier</li>
+            <li>Our trifold brochure with QR code makes it easy to share at events, nature centers, and parks</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════
+         SECTION 8: QUICK-FIRE STATS CHEAT SHEET
+         ═══════════════════════════════════════════════════════════ -->
+    <div class="section">
+      <div class="section-title green">8. Quick-Fire Stats Cheat Sheet</div>
+
+      <div class="faq-item" style="border-left-color: var(--green-dark);">
+        <div class="answer">
+          <strong>Memorize these numbers — judges love specifics:</strong>
+          <br><br>
+          <table style="width:100%; font-size:0.82rem; border-collapse:collapse;">
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">Bird species covered</td>
+              <td style="padding:4px 8px;">6,500+</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">Sacramento mammals covered</td>
+              <td style="padding:4px 8px;">16 species (9 native + 7 invasive)</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">Mammal model accuracy</td>
+              <td style="padding:4px 8px;">80% validation accuracy</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">Training data</td>
+              <td style="padding:4px 8px;">~4,800 audio clips from iNaturalist</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">Recording time</td>
+              <td style="padding:4px 8px;">3 seconds</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">Cost to use</td>
+              <td style="padding:4px 8px;">$0 — completely free, forever</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">Privacy</td>
+              <td style="padding:4px 8px;">100% — audio never leaves device</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">App download required</td>
+              <td style="padding:4px 8px;">No — works in any browser</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">BirdNET source</td>
+              <td style="padding:4px 8px;">Cornell Lab of Ornithology</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">Birds lost since 1970</td>
+              <td style="padding:4px 8px;">3 billion in North America</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">European Starlings released</td>
+              <td style="padding:4px 8px;">100 in 1890 &rarr; 200M+ today</td>
+            </tr>
+            <tr>
+              <td style="padding:4px 8px; font-weight:700; color:var(--green-dark);">Starling crop damage</td>
+              <td style="padding:4px 8px;">$800 million per year</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

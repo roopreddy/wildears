@@ -33,7 +33,7 @@ const Identifier = (() => {
           onError('Model failed to load: ' + msg.error);
           break;
         case 'results':
-          onResults(msg.detections);
+          onResults(msg.detections, msg.warning);
           break;
         case 'predict_error':
           onError('Identification failed: ' + msg.error);
